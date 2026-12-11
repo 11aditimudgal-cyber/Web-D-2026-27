@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 17: Form Attributes and Input Validation</title>
+</head>
+<body>
+
+    <h2>Assignment 17: Form Attributes and Input Validation</h2>
+    <p>Aim: To apply method, action, required, pattern, min, max and length validation.</p>
+
+    <form action="submit.php" method="POST">
+        <div>
+            <label for="fullname">Full name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Full name" required>
+        </div>
+        <br>
+        <div>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="you@college.edu" required>
+        </div>
+        <br>
+        <div>
+            <label for="mobile">Mobile:</label><br>
+            <input type="text" id="mobile" name="mobile" placeholder="10-digit mobile" pattern="[0-9]{10}" title="Enter exactly 10 digits" required>
+        </div>
+        <br>
+        <div>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Min 6 characters" minlength="6" required>
+        </div>
+        <br>
+        <div>
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" value="17" min="1" max="30" required>
+        </div>
+        <br>
+        <div>
+            <button type="submit">Register</button>
+        </div>
+    </form>
+
+</body>
+</html>
