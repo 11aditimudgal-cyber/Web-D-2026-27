@@ -1,0 +1,571 @@
+
+/* =================================
+   1. GENERAL CSS SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8faff;
+    color: #27344b;
+    line-height: 1.6;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+a {
+    text-decoration: none;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+
+/* =================================
+   2. NAVIGATION BAR - FLEXBOX
+================================= */
+
+.header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #dce5f0;
+}
+
+.navbar {
+    min-height: 70px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #3979df;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #27344b;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3979df;
+}
+
+.menu-toggle {
+    display: none;
+    padding: 7px 12px;
+    border: none;
+    background: #eaf1ff;
+    border-radius: 8px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   3. BUTTON DESIGN
+================================= */
+
+.primary-btn {
+    display: inline-block;
+    background: #3979df;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #2457ae;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   4. HERO SECTION - FLEXBOX
+================================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 75px 7%;
+    min-height: 480px;
+}
+
+.hero-content {
+    flex: 1;
+    animation: slideUp 0.8s ease;
+}
+
+.tagline {
+    color: #e58a45;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 52px);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #3979df;
+    display: block;
+}
+
+.hero p {
+    color: #68758a;
+    margin-bottom: 25px;
+    max-width: 520px;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px #cbd8eb;
+}
+
+
+/* =================================
+   5. COMMON SECTION DESIGN
+================================= */
+
+.section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #758197;
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   6. DASHBOARD - CSS GRID
+================================= */
+
+.dashboard {
+    background: #eef4ff;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.stat-card {
+    padding: 25px 15px;
+    border-radius: 18px;
+    background: white;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #d3dff0;
+}
+
+.stat-card span {
+    font-size: 35px;
+}
+
+.stat-card h3 {
+    margin: 10px 0;
+}
+
+.stat-card p {
+    color: #758197;
+    font-size: 14px;
+}
+
+.blue {
+    border-top: 5px solid #3979df;
+}
+
+.green {
+    border-top: 5px solid #2ebc86;
+}
+
+.orange {
+    border-top: 5px solid #f1a44c;
+}
+
+.purple {
+    border-top: 5px solid #9973df;
+}
+
+
+/* =================================
+   7. CONTENT CARDS
+================================= */
+
+.content-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    text-align: left;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #dce5f0;
+}
+
+.task-form label,
+.expense-form label,
+.contact-form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd7e8;
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+}
+
+input:focus, textarea:focus {
+    border-color: #3979df;
+    box-shadow: 0 0 0 3px #3979df20;
+}
+
+
+/* =================================
+   8. TASK LIST
+================================= */
+
+.task-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.task-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 5px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.task-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow-wrap: anywhere;
+}
+
+.task-label input {
+    width: auto;
+    accent-color: #3979df;
+}
+
+.task-label input:checked + span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.delete-btn {
+    background: #ffe7e7;
+    color: #d43d3d;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.status-text {
+    margin-top: 20px;
+    color: #3979df;
+    font-weight: bold;
+}
+
+
+/* =================================
+   9. FAMILY SCHEDULE TABLE
+================================= */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 480px;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #e6ebf2;
+    text-align: left;
+}
+
+th {
+    background: #eaf1ff;
+    color: #2457ae;
+}
+
+tr:hover {
+    background: #f5f8ff;
+}
+
+
+/* =================================
+   10. MEAL AND KIDS CARDS
+================================= */
+
+.meals, .kids {
+    background: #eef4ff;
+}
+
+.meal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.meal-card {
+    padding: 28px 20px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 5px 15px #dce5f0;
+    transition: 0.3s;
+}
+
+.meal-card:hover {
+    transform: translateY(-6px);
+}
+
+.meal-card span {
+    font-size: 40px;
+}
+
+.meal-card h3 {
+    margin: 12px 0;
+}
+
+.meal-card p {
+    color: #68758a;
+}
+
+
+/* =================================
+   11. EXPENSE TRACKER
+================================= */
+
+.expense-form {
+    display: grid;
+    gap: 10px;
+}
+
+.expense-heading {
+    margin-top: 25px;
+    color: #3979df;
+}
+
+.expense-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+/* =================================
+   12. CONTACT SECTION
+================================= */
+
+.contact {
+    background: #eaf1ff;
+}
+
+.contact-form {
+    max-width: 550px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+#formMessage {
+    margin-top: 15px;
+    color: #198754;
+}
+
+
+/* =================================
+   13. FOOTER
+================================= */
+
+.footer {
+    text-align: center;
+    background: #263b61;
+    color: white;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: white;
+}
+
+.footer-links a:hover {
+    color: #9cc5ff;
+}
+
+
+/* =================================
+   14. CSS ANIMATION
+================================= */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =================================
+   15. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 6%;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+
+    .stats-grid,
+    .meal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section h2 {
+        font-size: 25px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .content-card {
+        padding: 20px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+}

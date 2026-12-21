@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LifeMate - Your family daily management assistant">
+    <title>LifeMate | Family Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER AND NAVIGATION -->
+<header class="header">
+    <nav class="navbar">
+        <a href="#home" class="logo">💙 LifeMate</a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#planner">Planner</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#meals">Meals</a></li>
+            <li><a href="#expenses">Expenses</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- HOMEPAGE -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tagline">YOUR FAMILY, YOUR HAPPINESS ❤️</span>
+
+        <h1>Make Family Life
+            <span>Simple & Happy</span>
+        </h1>
+
+        <p>
+            Manage your family schedules, household tasks,
+            meals and expenses in one convenient place.
+            Spend less time worrying and more time together.
+        </p>
+
+        <a href="#dashboard" class="primary-btn">
+            Explore LifeMate →
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900"
+        alt="Happy family spending time together">
+    </div>
+</section>
+
+<!-- DASHBOARD -->
+<section class="section dashboard" id="dashboard">
+    <h2>Welcome to Your Family Dashboard 👋</h2>
+    <p class="subtitle">Everything important at a glance.</p>
+
+    <div class="stats-grid">
+        <article class="stat-card blue">
+            <span>📅</span>
+            <h3>Family Schedule</h3>
+            <p>Plan your activities</p>
+        </article>
+
+        <article class="stat-card green">
+            <span>✅</span>
+            <h3 id="completedCount">0 Tasks</h3>
+            <p>Completed activities</p>
+        </article>
+
+        <article class="stat-card orange">
+            <span>🍎</span>
+            <h3>Meal Planner</h3>
+            <p>Plan your meals</p>
+        </article>
+
+        <article class="stat-card purple">
+            <span>💰</span>
+            <h3 id="expenseTotal">₹0</h3>
+            <p>Total recorded expenses</p>
+        </article>
+    </div>
+</section>
+
+<!-- TASK PLANNER -->
+<section class="section planner" id="planner">
+    <h2>Daily Family Planner 📝</h2>
+    <p class="subtitle">Organise your family's daily responsibilities.</p>
+
+    <div class="content-card">
+        <form id="taskForm" class="task-form">
+            <label for="taskInput">Enter a new task</label>
+
+            <div class="input-row">
+                <input type="text" id="taskInput"
+                    placeholder="Example: Buy groceries"
+                    maxlength="100" required>
+
+                <button type="submit" class="primary-btn">
+                    Add Task
+                </button>
+            </div>
+        </form>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <p id="taskStatus" class="status-text">
+            Start organising your day!
+        </p>
+    </div>
+</section>
+
+<!-- FAMILY SCHEDULE -->
+<section class="section" id="schedule">
+    <h2>Family Weekly Schedule 📅</h2>
+    <p class="subtitle">Keep track of important family activities.</p>
+
+    <div class="content-card table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Activity</th>
+                    <th>Time</th>
+                    <th>Assigned To</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>School</td>
+                    <td>8:00 AM</td>
+                    <td>Children</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Grocery Shopping</td>
+                    <td>6:00 PM</td>
+                    <td>Parents</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Homework</td>
+                    <td>5:00 PM</td>
+                    <td>Children</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>Family Exercise</td>
+                    <td>7:00 AM</td>
+                    <td>Everyone</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>Family Movie Night</td>
+                    <td>8:00 PM</td>
+                    <td>Everyone</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- MEAL PLANNER -->
+<section class="section meals" id="meals">
+    <h2>Healthy Meal Planner 🍎</h2>
+    <p class="subtitle">Some simple meal ideas for your family.</p>
+
+    <div class="meal-grid">
+        <article class="meal-card">
+            <span>🥞</span>
+            <h3>Breakfast</h3>
+            <p>Idli, dosa, fruits and milk.</p>
+        </article>
+
+        <article class="meal-card">
+            <span>🥗</span>
+            <h3>Lunch</h3>
+            <p>Rice, dal, vegetables and salad.</p>
+        </article>
+
+        <article class="meal-card">
+            <span>🍲</span>
+            <h3>Dinner</h3>
+            <p>Roti, paneer and vegetable curry.</p>
+        </article>
+    </div>
+</section>
+
+<!-- EXPENSE TRACKER -->
+<section class="section" id="expenses">
+    <h2>Family Expense Tracker 💰</h2>
+    <p class="subtitle">Keep track of your household spending.</p>
+
+    <div class="content-card">
+        <form id="expenseForm" class="expense-form">
+
+            <label for="expenseName">Expense name</label>
+            <input type="text" id="expenseName"
+                placeholder="Example: Groceries" required>
+
+            <label for="expenseAmount">Amount (₹)</label>
+            <input type="number" id="expenseAmount"
+                placeholder="Enter amount" min="1" step="0.01" required>
+
+            <button type="submit" class="primary-btn">
+                Add Expense
+            </button>
+        </form>
+
+        <h3 class="expense-heading">
+            Total: <span id="totalAmount">₹0.00</span>
+        </h3>
+
+        <ul id="expenseList" class="task-list"></ul>
+    </div>
+</section>
+
+<!-- KIDS CORNER -->
+<section class="section kids">
+    <h2>Kids' Corner 🎒</h2>
+    <p class="subtitle">Make children's daily activities easier to manage.</p>
+
+    <div class="meal-grid">
+        <article class="meal-card">
+            <span>📚</span>
+            <h3>Homework</h3>
+            <p>Keep track of school assignments.</p>
+        </article>
+
+        <article class="meal-card">
+            <span>⚽</span>
+            <h3>Activities</h3>
+            <p>Remember sports and extracurricular events.</p>
+        </article>
+
+        <article class="meal-card">
+            <span>🎨</span>
+            <h3>Creativity</h3>
+            <p>Encourage hobbies and creative learning.</p>
+        </article>
+    </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="section contact" id="contact">
+    <h2>Contact LifeMate 💙</h2>
+    <p class="subtitle">Share your suggestions and feedback with us.</p>
+
+    <form id="contactForm" class="content-card contact-form">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name"
+            placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+            placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" rows="5"
+            placeholder="Write your message here..."
+            required></textarea>
+
+        <button type="submit" class="primary-btn">
+            Submit Message
+        </button>
+
+        <p id="formMessage" role="status"></p>
+    </form>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h2>💙 LifeMate</h2>
+    <p>Your family's everyday companion.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p>© 2026 LifeMate. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
